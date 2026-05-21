@@ -3,8 +3,10 @@
 
 Combinaisons de 2 outils de scanners de port
 
-<span style="color: #dddddd;">👁️</span> Nmap  
-<span style="color: #dddddd;">🔥</span> Masscan
+| Outils | URLs |
+| --- | --- |
+| <span style="color: #dddddd;">👁️</span> Nmap | https://nmap.org |
+| <span style="color: #dddddd;">🔥</span> Masscan | https://github.com/robertdavidgraham/masscan |
 
 ## 🛠️ Installation d'outils & emoji
 
