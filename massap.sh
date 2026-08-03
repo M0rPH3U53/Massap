@@ -38,9 +38,6 @@ mkdir -p ${REPORT_DIR}
 gateway='192.168.56.1'
 mac='0a:00:27:00:00:00'
 
-mass='res_ports.txt'
-ports='ports.txt'
-
 echo -ne "${BLEU}[i]${RESET} ${BLANC}IP:${RESET} "
 read IP
 
@@ -50,31 +47,28 @@ echo " "
 
 # Scan les 65535 ports avec Masscan
 echo -ne "🔥 ${VERT}[+]${RESET} ${BLANC}Masscan${RESET} ${VERT}${IP}${RESET}..."
-masscan ${IP} -p- --rate ${rate} --router-ip ${gateway} --router-mac ${mac} -oG ${mass} > /dev/null 2>&1
+ports=$(masscan ${IP} -p- --rate ${rate} --router-ip ${gateway} --router-mac ${mac} 2>/dev/null)
 echo -e "${JAUNE}100%${RESET}"
 
-# Verifie si des ports sont ouvers
-if [ ! -s "${mass}" ]; then
+# Verifie si des ports sont ouverts
+if [ -z "${ports}" ]; then
     echo -e "${ROUGE}[-]${RESET} ${BLANC}Aucun port ouvert${RESET}"
     exit 1
 else
-    grep "open" ${mass} | awk '{print $7}' | cut -d'/' -f1 > ${ports}
+    open=$(echo "${ports}" | grep open | awk '{print $4}' | cut -d'/' -f1)
 fi
 
 # Scan les ports d'apres les resultat de Masscan & genere un rapport
 echo -ne "👁️ ${VERT}[+]${RESET} ${BLANC}Nmap${RESET} ${VERT}${IP}${RESET}..."
-nmap -sS -A -p $(cat ${ports} | tr '\n' ',') --script vuln -v -oX ${REPORT_DIR}/${IP}-tcp.xml ${IP} > /dev/null 2>&1
+nmap -sS -A -p "${clean}" --script vuln -v -oX ${REPORT_DIR}/${IP}-tcp.xml ${IP} > /dev/null 2>&1
 echo -e "${JAUNE}100%${RESET}"
 
 # Affiche les ports ouverts
 echo " "
-grep "open" ${mass} | awk '{print "'"${VERT}"'[+]'"${RESET}"''"${BLANC}"' " $7 "'"${RESET}"'"}' | cut -d'/' -f1 | awk '{print $0 "'"${BLANC}"'/tcp open'"${RESET}"'"}'
+echo "${open}" | awk '{print "'"${VERT}"'[+]'"${RESET}"''"${BLANC}"' " $1 "'"${RESET}"'"}' | cut -d'/' -f1 | awk '{print $0 "'"${BLANC}"'/tcp open'"${RESET}"'"}'
 
 # Converti le .xml en .html
 xsltproc ${REPORT_DIR}/${IP}-tcp.xml > ${REPORT_DIR}/${IP}-tcp.html
-
-# Supprime les fichier txt apres scan
-rm ${ports} ${mass}
 
 # Affiche le chemin du rapport nmap
 view_rapports() {
