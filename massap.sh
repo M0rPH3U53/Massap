@@ -58,6 +58,8 @@ else
     open=$(echo "${ports}" | grep open | awk '{print $4}' | cut -d'/' -f1)
 fi
 
+clean=$(echo "${open}" | tr '\n' ',' | sed 's/,$//')
+
 # Scan les ports d'apres les resultat de Masscan & genere un rapport
 echo -ne "👁️ ${VERT}[+]${RESET} ${BLANC}Nmap${RESET} ${VERT}${IP}${RESET}..."
 nmap -sS -A -p "${clean}" --script vuln -v -oX ${REPORT_DIR}/${IP}-tcp.xml ${IP} > /dev/null 2>&1
