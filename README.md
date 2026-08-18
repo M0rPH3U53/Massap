@@ -8,7 +8,7 @@ Combinaisons de 2 outils de scanners de port
 | <span style="color: #dddddd;">👁️</span> Nmap | https://nmap.org |
 | <span style="color: #dddddd;">🔥</span> Masscan | https://github.com/robertdavidgraham/masscan |
 
-## 🛠️ Outils & emoji
+## 🚀 Installation
 
 ```
 ┌─[m0rph3u5@parrot]─[~]
