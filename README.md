@@ -27,13 +27,12 @@ mac='0a:00:27:00:00:00'
 
 https://github.com/user-attachments/assets/e38cab33-d284-4067-95c5-b75f14bccd1c
 
-## 👁️ Demo
+## 📋 Rapport
 [192.168.56.253-tcp.html](https://github.com/user-attachments/files/36922658/192.168.56.253-tcp.html)
 
 </head>
 <body>
 <a name="top"></a><div id="container">
-<h1>Nmap Scan Report - Scanned at Sun Dec 27 19:10:31 2026</h1>
 <ul id="menu">
 <li><a href="#scansummary">Scan Summary</a></li>
 <li> <a href="#host_192_168_56_253" class="up">192.168.56.253</a>
