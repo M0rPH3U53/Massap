@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/e38cab33-d284-4067-95c5-b75f14bccd1c
     Verbosity: 1; Debug level 0</p>
 <p>Nmap done at Sun Dec 27 19:16:50 2026; 1 IP address (1 host up) scanned in 378.74 seconds</p>
 <hr class="print_only">
-<a name="host_192_168_56_253"></a><h2 class="up">192.168.56.253<span class="print_only">(online)</span>
+<a name="host_192_168_56_253"></a><h2 class="up">192.168.56.253<span class="print_only"></span>
 </h2>
 <div id="hostblock_192.168.56.253" class="unhidden">
 <h3>Address</h3>
