@@ -1502,7 +1502,7 @@ Spidering limited to: maxdepth=3; maxpagecount=20; withinhost=192.168.56.253
 </table>
 
 <br><a href="javascript:toggle('metrics_192.168.56.253');">
-    Misc Metrics <span class="noprint"><small> (click to expand)</small></span></a><div id="metrics_192.168.56.253" class="hidden"><table cellspacing="1">
+    Misc Metrics <span class="noprint"><small></small></span></a><div id="metrics_192.168.56.253" class="hidden"><table cellspacing="1">
 <tr class="head">
 <td>Metric</td>
 <td>Value</td>
