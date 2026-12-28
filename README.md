@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/e38cab33-d284-4067-95c5-b75f14bccd1c
 <h1>Nmap Scan Report - Scanned at Sun Dec 27 19:10:31 2026</h1>
 <ul id="menu">
 <li><a href="#scansummary">Scan Summary</a></li>
-<li> | <a href="#host_192_168_56_253" class="up">192.168.56.253</a>
+<li> <a href="#host_192_168_56_253" class="up">192.168.56.253</a>
 </li>
 </ul>
 <a name="scansummary"></a><hr class="print_only">
