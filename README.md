@@ -15,7 +15,7 @@ Combinaisons de 2 outils de scanners de port
 └──╼ $ sudo apt install masscan nmap xsltproc fonts-noto-color-emoji
 ```
 ## ⚠️ Config reseau
-A modifier selon vos parametre reseau
+A modifier selon vos parametre reseau (dans le script)
 
 ```
 # Config Reseau
