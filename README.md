@@ -1532,7 +1532,7 @@ Spidering limited to: maxdepth=3; maxpagecount=20; withinhost=192.168.56.253
 </div>
 </div>
 <div id="menubox" class="noprint">
-<a href="#top"><small>Go to top</small></a><br><a href="javascript:toggleAll('closed');"><small>Toggle Closed Ports</small></a><br><a href="javascript:toggleAll('filtered');"><small>Toggle Filtered Ports</small></a>
+<a href="#top"><small></small></a><br><a href="javascript:toggleAll('closed');"><small></small></a><br><a href="javascript:toggleAll('filtered');"><small></small></a>
 </div>
 </body>
 </html>
