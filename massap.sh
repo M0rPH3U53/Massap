@@ -73,15 +73,5 @@ echo "${open}" | awk '{print "'"${VERT}"'[+]'"${RESET}"''"${BLANC}"' " $1 "'"${R
 xsltproc ${REPORT_DIR}/${IP}-tcp.xml > ${REPORT_DIR}/${IP}-tcp.html
 
 # Affiche le chemin du rapport nmap
-view_rapports() {
-	
-    echo " "
-    printf "==========================================================\n"
-    echo -e "|${BLANC}                         Rapport                       ${RESET}|"
-    printf "==========================================================\n"
-    printf "| %-00s:%-49s |\n" "Nmap" "${REPORT_DIR}/${IP}-tcp.html"
-    printf "==========================================================\n"
-
-}
-
-view_rapports
+echo -e " "
+echo "📋 Rapport --> ${REPORT_DIR}"
